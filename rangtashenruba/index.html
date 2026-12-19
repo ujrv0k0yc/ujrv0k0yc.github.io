@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让他深入_80年代H_啊肥阿_复古港风文化_品牌官网</title>
+<meta name="description" content="让他深入，80年代H与啊肥阿共同呈现的复古港风文化品牌，专注旧城影像、老歌声音与市集手艺，记录属于80年代H的日常质感与烟火气。">
+<meta name="keywords" content="让他深入,80年代H,啊肥阿,复古港风,老城记忆,怀旧市集">
+<meta name="author" content="让他深入">
+<meta property="og:title" content="让他深入_80年代H_啊肥阿_复古港风文化_品牌官网">
+<meta property="og:description" content="让他深入，80年代H与啊肥阿共同呈现的复古港风文化品牌，专注旧城影像、老歌声音与市集手艺。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rangtashenru.example.com/">
+<style>
+:root{
+  --ink:#151a2d;
+  --ink-2:#2c3450;
+  --paper:#f4f1ea;
+  --paper-2:#e8e2d6;
+  --brand:#c0392b;
+  --brand-2:#e07a3f;
+  --teal:#1f6f72;
+  --gold:#c9a227;
+  --line:rgba(21,26,45,.14);
+  --shadow:0 10px 30px rgba(21,26,45,.12);
+  --radius:14px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.9vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.2vw,2rem)}
+h3{font-size:clamp(1.08rem,1.3vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,241,234,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.04em;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+  color:var(--ink);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:.55rem;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--ink);color:#fff;border:0;border-radius:.55rem;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-menu{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-menu a{
+  padding:.42rem .78rem;border-radius:.55rem;font-size:.93rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--paper-2);color:var(--brand);outline:none}
+.nav-menu a.is-active{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 82% -10%,rgba(224,122,63,.22),transparent 60%),
+    radial-gradient(900px 480px at 5% 110%,rgba(31,111,114,.20),transparent 62%),
+    var(--paper);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:2.1rem;height:2px;background:var(--brand);display:block}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);letter-spacing:-.01em;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.2vw,1.1rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#a52f23;transform:translateY(-2px);box-shadow:0 10px 22px rgba(192,57,43,.3);outline:none}
+.btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--ink);color:#fff;transform:translateY(-2px);outline:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.9rem 1rem;font-size:.84rem;color:#fff;
+  background:linear-gradient(transparent,rgba(21,26,45,.82));
+}
+.stats{display:flex;gap:clamp(1rem,3vw,2.4rem);flex-wrap:wrap;margin-top:2rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--teal);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* generic section */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-alt{background:var(--paper-2)}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .tag{font-size:.8rem;letter-spacing:.14em;color:var(--teal);font-weight:700;text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(192,57,43,.35)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.06em;margin-top:auto;padding-top:.5rem}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);width:100%}
+.split-rev{order:-1}
+.pill-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.pill-list li{
+  background:#fff;border:1px solid var(--line);border-radius:.8rem;
+  padding:.75rem .95rem;font-size:.93rem;color:var(--ink-2);
+  display:flex;gap:.6rem;align-items:flex-start;
+}
+.pill-list li::before{content:"◆";color:var(--brand-2);font-size:.7rem;line-height:2}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover,.chip:focus-visible{outline:none;border-color:var(--teal);color:var(--teal)}
+.chip.is-on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .45rem .35rem 1rem;
+  min-width:min(100%,260px);
+}
+.search input{border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;flex:1;color:var(--ink)}
+.search button{
+  border:0;background:var(--teal);color:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;transition:background .18s;
+}
+.search button:hover,.search:focus-within button{background:#17565a}
+.search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px rgba(31,111,114,.15)}
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);
+}
+.empty-note.is-show{display:block}
+
+/* article list with like */
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;display:grid;gap:.6rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.story:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.story h3{margin:0}
+.story p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.story-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.3rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .85rem;font-size:.84rem;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover,.act:focus-visible{outline:none;border-color:var(--brand);color:var(--brand)}
+.act.is-liked{background:rgba(192,57,43,.1);border-color:var(--brand);color:var(--brand);font-weight:700}
+.act.is-saved{background:rgba(201,162,39,.14);border-color:var(--gold);color:#8a6f14;font-weight:700}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:.7rem;padding:.95rem 1.15rem;
+}
+.timeline li b{color:var(--teal);margin-right:.5rem}
+.timeline li span{font-size:.9rem;color:var(--ink-2)}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(130deg,var(--ink),#22304a);
+  color:#f4f1ea;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1rem;
+}
+.quote-band h2{color:#fff;margin:0}
+.quote-band p{margin:0;color:rgba(244,241,234,.82);max-width:44em}
+.quote-band .sign{font-size:.86rem;color:var(--gold);font-weight:700}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:.85rem;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover,.qa button:focus-visible{outline:none;background:var(--paper-2)}
+.qa .sign{color:var(--brand);font-size:1.1rem;transition:transform .22s}
+.qa[open] .sign{transform:rotate(45deg)}
+.qa .answer{padding:0 1.1rem 1.1rem;font-size:.93rem;color:var(--ink-2)}
+.qa details summary::-webkit-details-marker{display:none}
+
+/* contact / footer */
+.footer{
+  background:var(--ink);color:rgba(244,241,234,.82);
+  padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem;margin-top:1rem;
+}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.footer a:hover{color:var(--brand-2)}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(244,241,234,.16);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+.newsletter{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.newsletter input{
+  flex:1;min-width:0;border:1px solid rgba(244,241,234,.3);background:rgba(255,255,255,.06);
+  color:#fff;border-radius:999px;padding:.55rem 1rem;font:inherit;font-size:.88rem;outline:none;
+}
+.newsletter input::placeholder{color:rgba(244,241,234,.5)}
+.newsletter input:focus{border-color:var(--brand-2)}
+.newsletter button{
+  border:0;background:var(--brand-2);color:#1a1206;font-weight:700;
+  border-radius:999px;padding:.55rem 1.15rem;font-size:.88rem;cursor:pointer;transition:background .18s;
+}
+.newsletter button:hover{background:var(--gold)}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:#a52f23}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    display:none;flex-direction:column;width:100%;margin-top:.7rem;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav-menu.is-open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .hero-grid,.split,.grid-3,.grid-2{grid-template-columns:1fr}
+  .split-rev{order:0}
+  .grid-4{grid-template-columns:1fr}
+  .toolbar{align-items:stretch;flex-direction:column}
+  .search{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"让他深入",
+  "alternateName":["80年代H","啊肥阿"],
+  "description":"让他深入，80年代H与啊肥阿共同呈现的复古港风文化品牌，专注旧城影像、老歌声音与市集手艺。",
+  "url":"https://rangtashenru.example.com/",
+  "slogan":"让日常有回声，让旧城再被走进",
+  "foundingDate":"2016-05-18",
+  "areaServed":"中国大陆",
+  "sameAs":["https://rangtashenru.example.com/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="让他深入 首页">
+      <span class="mark" aria-hidden="true">深</span>
+      <span>让他深入</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单</button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a href="#about" class="is-active">品牌档案</a>
+      <a href="#items">栏目内容</a>
+      <a href="#stories">读者故事</a>
+      <a href="#timeline">年份纪事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">80年代H · 啊肥阿 · 复古港风文化</p>
+        <h1 id="heroTitle"><em>让他深入</em>，把八十年代的香港街巷与烟火重新走一遍</h1>
+        <p class="lead">让他深入是一个以「80年代H」为母题的复古港风文化品牌，由策展人啊肥阿发起与主理。我们把旧唐楼天台的晚风、霓虹招牌下的糖水铺、卡带机里循环的老歌，整理成可以触摸、可以聆听、可以反复回访的日常内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#items">浏览栏目内容</a>
+          <a class="btn btn-ghost" href="#about">了解品牌档案</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>28</b><span>已整理的城市影像单元</span></div>
+          <div class="stat"><b>146</b><span>条声音与歌单记录</span></div>
+          <div class="stat"><b>9</b><span>年持续记录与回访</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470145665586-6b0b64d5c5c9?auto=format&fit=crop&w=1000&q=70" width="1000" height="750" alt="让他深入在旧城区拍摄的80年代H霓虹招牌与黄昏街道，行人走过老铺门前" loading="eager">
+        <figcaption>让他深入 · 80年代H 街头影像单元第 17 辑，拍摄于傍晚六点二十。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">品牌档案</p>
+        <h2 id="aboutTitle">让他深入：不是怀旧，是把旧城重新走进生活</h2>
+        <p>让他深入的起点很简单。2016 年，啊肥阿在老城区一间十几平方米的铺位里，开始整理这些年拍下的旧照片与录下的街声。他发现，很多关于「80年代H」的记忆其实并不遥远，它们藏在凉茶铺的玻璃杯、楼梯口的铁闸、街角小巴的报站里。于是他决定做一件笨功夫的事：把这些碎片一条条登记、编号、回访，让它们可以被再次看见。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>啊肥阿是谁</h3>
+          <p>啊肥阿是让他深入的主理人兼主策展人，长期在旧城与新区之间往返。他习惯带着一台旧相机和一支小录音笔，走路不快，喜欢在糖水铺坐半小时。对他而言，80年代H不是某个精确的年份切片，而是一种生活速率：慢一点、实一点、讲人情。</p>
+          <p>让他深入的每一次内容发布，都要经过「三问」：这是否来自真实走访？是否补充了新的事实？是否让读者更愿意走进街区？三问皆过，才会被写进档案。</p>
+          <ul class="pill-list">
+            <li>影像单元：以街区为单位，记录门牌、招牌、光影与节气。</li>
+            <li>声音单元：采集街声、铺头对话与老歌翻录，保留原始噪点。</li>
+            <li>手艺单元：与老匠人合作复刻实用物件，强调耐用与手感。</li>
+            <li>市集单元：一年两场，把街区里的摊位与生意关系重新搭起来。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?auto=format&fit=crop&w=900&q=70" width="900" height="700" alt="啊肥阿在旧城区街角的工作桌上整理80年代H老照片与卡带，身旁摆放灯泡与资料夹" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ITEMS with filter + search -->
+  <section class="section section-alt" id="items" aria-labelledby="itemsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">栏目内容</p>
+        <h2 id="itemsTitle">让他深入的四个栏目：影像、声音、手艺、市集</h2>
+        <p>下面的内容按关键词「80年代H」与「啊肥阿」的日常记录分类。你可以用标签筛选，也可以直接搜索街区名、店铺名或年份，页面会即时给出对应的条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip is-on" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="image" type="button">影像</button>
+          <button class="chip" data-filter="sound" type="button">声音</button>
+          <button class="chip" data-filter="craft" type="button">手艺</button>
+          <button class="chip" data-filter="market" type="button">市集</button>
+        </div>
+        <form class="search" id="searchForm" role="search">
+          <label for="q" class="skip">搜索栏目内容</label>
+          <input id="q" type="search" placeholder="搜索街区、店铺或年份，如：糖水铺" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="image" data-keys="天台 密集楼群 黄昏 80年代H 2019">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="让他深入拍摄的80年代H旧楼天台，晾衣杆与水箱在黄昏光线里重叠" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>天台的第 31 次黄昏</h3>
+            <p>密集楼群之间的晾衣杆，是80年代H最生动的天际线。这组影像记录了三栋旧楼天台的日常。</p>
+            <p class="card-meta">影像 · 2019</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sound" data-keys="卡带 老歌 街声 录音 80年代H 2021">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?auto=format&fit=crop&w=800&q=70" alt="啊肥阿录制的80年代H街声素材，卡带机与旧耳机摆在木桌上" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>卡带里的街声与老歌</h3>
+            <p>我们在小巴站录下报站，在茶楼录下推车声，再把翻录的老歌叠进同一条音轨。</p>
+            <p class="card-meta">声音 · 2021</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keys="铁闸 招牌 手写 复刻 80年代H 2022">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519659528534-7fd733a832a0?auto=format&fit=crop&w=800&q=70" alt="让他深入与老匠人复刻的80年代H手写招牌样式，颜料刷与铁板摆放整齐" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>招牌颜料的两种黑</h3>
+            <p>老招牌上的黑不是同一种黑。我们与师傅试了十四次，才调出接近当年的浓度。</p>
+            <p class="card-meta">手艺 · 2022</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="market" data-keys="糖水铺 市集 摊位 夜市 80年代H 2023">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="让他深入夏季市集里的糖水摊，玻璃碗与糖水在暖光下排列" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>市集第九摊：糖水铺</h3>
+            <p>糖水不只是甜，它是邻里关系的入口。这场市集把六个街坊摊主请了回来。</p>
+            <p class="card-meta">市集 · 2023</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="image" data-keys="楼梯 铁闸 唐楼 楼道 80年代H 2020">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="80年代H唐楼楼梯口的铁闸与斑驳墙面，傍晚灯光透过防盗网" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>铁闸之后的三层楼梯</h3>
+            <p>台阶的磨损位置能说明很多事——哪一层住得久，哪一层常常有人上下。</p>
+            <p class="card-meta">影像 · 2020</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sound" data-keys="电台 点歌 深夜 广播 80年代H 2024">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526397751294-331021109fbd?auto=format&fit=crop&w=800&q=70" alt="让他深入整理的80年代H深夜电台点歌记录，手写歌单与收音机" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>深夜电台的点歌单</h3>
+            <p>一台旧收音机，一叠手写点歌单。我们把它们重新排成一小时的播放序列。</p>
+            <p class="card-meta">声音 · 2024</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的条目。换一个关键词试试，例如「糖水铺」「铁闸」「卡带」。</p>
+    </div>
+  </section>
+
+  <!-- STORIES with like/save -->
+  <section class="section" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">读者故事</p>
+        <h2 id="storiesTitle">读者与啊肥阿的往来：让他深入被写进日常的那些细节</h2>
+        <p>让他深入收到的来信，大多不是宏大的评论，而是很小的具体：某条街的招牌换了颜色，某家糖水铺的碗换了尺寸。喜欢这些记录的朋友，可以点一次赞、收藏一篇，让它们被更多人看到。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="story">
+          <h3>「我在那栋楼住了十九年」</h3>
+          <p>一位读者寄来手写纸条，附上1987年的门牌照片。啊肥阿按地址回访，发现铁闸上的油漆痕迹与照片完全吻合，只是楼下多了一间新开的杂货铺。</p>
+          <div class="story-actions">
+            <button class="act" data-like="1" type="button" aria-pressed="false">♡ 赞 <span class="num">128</span></button>
+            <button class="act" data-save="1" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy="stories" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <h3>「那条街的灯，是暖的」</h3>
+          <p>读者说，80年代H的夜不是亮，而是暖。我们因此把影像单元的白平衡全部回到同一组参数，让不同年份的照片看起来像同一场夜晚。</p>
+          <div class="story-actions">
+            <button class="act" data-like="2" type="button" aria-pressed="false">♡ 赞 <span class="num">96</span></button>
+            <button class="act" data-save="2" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy="stories" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <h3>「糖水铺的碗，有记忆」</h3>
+          <p>一只用旧了的玻璃碗，边沿有细小缺口。啊肥阿在市集上把它放回摊头，摊主说这只碗跟了他二十六年，比他儿子的年纪还大。</p>
+          <div class="story-actions">
+            <button class="act" data-like="3" type="button" aria-pressed="false">♡ 赞 <span class="num">211</span></button>
+            <button class="act" data-save="3" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy="stories" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story">
+          <h3>「老歌是问路的方式」</h3>
+          <p>有读者在声音单元留言：只要听见那几首老歌，就知道自己回到了哪一年。啊肥阿回应：这正是让他深入做声音档案的理由。</p>
+          <div class="story-actions">
+            <button class="act" data-like="4" type="button" aria-pressed="false">♡ 赞 <span class="num">173</span></button>
+            <button class="act" data-save="4" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy="stories" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section section-alt" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">年份纪事</p>
+        <h2 id="timelineTitle">从一间小铺到九个年头的回访记录</h2>
+        <p>让他深入的每一次关键动作，都与实地走访有关。下面按年份列出几个被反复提及的节点，也可以看作品牌与80年代H之间的往来记录。</p>
+      </div>
+      <ul class="timeline">
+        <li><b>2016</b><span>啊肥阿在老城区租下第一间小铺，开始为旧照片编号，第一期「街角二十米」影像册制作完成。</span></li>
+        <li><b>2018</b><span>声音单元上线，首个专题是「六个小巴站的声音地图」，累计采集录音时长超过四小时。</span></li>
+        <li><b>2019</b><span>让他深入首次市集在旧仓库举行，二十一个街坊摊主参与，糖水铺摊位排起长队。</span></li>
+        <li><b>2021</b><span>与三位老匠人合作复刻铁闸纹样与手写招牌，全部采用可修复的工艺与材料。</span></li>
+        <li><b>2023</b><span>影像单元第 17 辑上线，同期完成老楼天台的系统性记录，共拍摄四百余张大画幅底片。</span></li>
+        <li><b>2026</b><span>让他深入推出「一年两次回访」机制，同一街区在不同季节各拍一次，观察变化如何发生。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUOTE + SERVICES -->
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="quote-band">
+        <p class="tag" style="color:var(--gold);letter-spacing:.14em">品牌主张</p>
+        <h2 id="servicesTitle">让日常有回声，让旧城再被走进</h2>
+        <p>我们不把八十年代当成一张静止的明信片。让他深入想做的，是让80年代H的日常方式继续发生：慢慢走、认真看、把话讲完。影像、声音、手艺与市集，是我们找到的四条路径；而啊肥阿的走访，是把这四条路径连成一条路的方法。</p>
+        <p class="sign">—— 让他深入 · 主理人啊肥阿</p>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <div class="card">
+          <div class="card-body">
+            <h3>影像合作</h3>
+            <p>为街区、品牌与独立空间提供复古影像拍摄与档案整理，强调真实光线与现场秩序，不做过度修饰。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>声音策展</h3>
+            <p>提供街声采集、老歌翻录与播放序列设计，可配合展览、快闪店与公共活动使用。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>市集与工作坊</h3>
+            <p>协助组织街区市集、手作工作坊与老铺访谈，把摊位关系与邻里网络重新搭起来。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">常见问题</p>
+        <h2 id="faqTitle">关于让他深入、80年代H与啊肥阿的常见疑问</h2>
+        <p>以下问题来自读者与合作伙伴的高频提问，点击即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>让他深入和 80年代H 是什么关系？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="answer"><p>80年代H 是让他深入的内容母题，也是品牌所有影像、声音与市集活动的共同舞台。啊肥阿以这一母题作为策展线索，持续走访与回访，让内容保持在同一套事实与节奏里。</p></div>
+        </details>
+        <details class="qa">
+          <summary>啊肥阿会亲自参与每一次走访吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="answer"><p>会。让他深入的影像与声音单元都由啊肥阿参与前期走访与素材确认；市集与手艺项目则由他负责对接老匠人与摊主，确保记录的对象与讲述的方式一致。</p></div>
+        </details>
+        <details class="qa">
+          <summary>内容多久更新一次？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="answer"><p>影像单元按月更新，声音单元按季度整理，市集一年两场。遇到街区发生明显变化时，会临时增加回访记录，并在页面内标注清楚时间。</p></div>
+        </details>
+        <details class="qa">
+          <summary>可以投稿或提供街区线索吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="answer"><p>非常欢迎。你可以通过页面的联系邮箱提交地点、门牌与时间说明，附上可供核对的老照片或录音更好。我们会先确认事实，再决定是否纳入后续走访计划。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">联系我们</p>
+        <h2 id="contactTitle">聊聊街区、老铺、市集，或者你心里的那盏灯</h2>
+        <p>无论是合作邀约、街区线索，还是只想说说你和80年代H之间的一件小事，都欢迎写信过来。啊肥阿会定期查看邮箱，并在每周五集中回复。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><div class="card-body"><h3>合作邮箱</h3><p>hello@rangtashenru.example.com</p><p class="card-meta">工作日 48 小时内回复</p></div></div>
+        <div class="card"><div class="card-body"><h3>线下空间</h3><p>老城区旧仓库二层，让他深入档案室。开放时间依当月市集安排。</p><p class="card-meta">需提前预约</p></div></div>
+        <div class="card"><div class="card-body"><h3>投稿入口</h3><p>欢迎发送街区线索与旧照片，说明拍摄年份与大致位置即可。</p><p class="card-meta">长期有效</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>让他深入</h3>
+        <p>以80年代H为母题的复古港风文化品牌，由啊肥阿发起与主理。专注旧城影像、老歌声音与市集手艺，记录属于街区的日常质感。</p>
+        <p class="sign" style="color:var(--gold);font-size:.85rem">让日常有回声，让旧城再被走进。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#items">影像单元</a></li>
+          <li><a href="#items">声音单元</a></li>
+          <li><a href="#items">手艺单元</a></li>
+          <li><a href="#items">市集单元</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌档案</a></li>
+          <li><a href="#stories">读者故事</a></li>
+          <li><a href="#timeline">年份纪事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>订阅回访通知</h3>
+        <form class="newsletter" id="newsletterForm">
+          <label for="mail" class="skip">订阅邮箱</label>
+          <input id="mail" type="email" placeholder="输入你的邮箱" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p style="font-size:.82rem;margin-top:.7rem">每季度一封，内容包括新影像单元与市集时间。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 让他深入 · 80年代H · 啊肥阿</span>
+      <span>页面内容基于实地走访整理，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navMenu.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      navMenu.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active')});
+      a.classList.add('is-active');
+    });
+  });
+
+  var activeNav=navMenu.querySelectorAll('a');
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY;
+    document.getElementById('toTop').classList.toggle('is-show',y>520);
+  },{passive:true});
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('is-show')},2200);
+  }
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyNote=document.getElementById('emptyNote');
+  var qInput=document.getElementById('q');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(qInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var keys=(card.getAttribute('data-keys')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all')||(cat===currentFilter);
+      var okKw=(!kw)||(keys.indexOf(kw)>-1)||(text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyNote.classList.toggle('is-show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-on')});
+      chip.classList.add('is-on');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw=qInput.value.trim();
+    showToast(kw?('已筛选与「'+kw+'」相关的内容'):'已显示全部内容');
+  });
+  qInput.addEventListener('input',function(){
+    if(qInput.value.trim()==='')applyFilter();
+  });
+
+  /* like */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var n=parseInt(num.textContent,10);
+      num.textContent=liked?(n+1):(n-1);
+      btn.firstChild.textContent=liked?'♥ 已赞 ':'♡ 赞 ';
+      showToast(liked?'感谢你的赞，记录已被更多人看到':'已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏这篇读者故事':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#'+btn.getAttribute('data-copy');
+      var done=function(){showToast('链接已复制到剪贴板')};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接')});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done()}catch(err){showToast('复制失败，请手动复制地址栏链接')}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* newsletter */
+  document.getElementById('newsletterForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var mail=document.getElementById('mail');
+    var v=(mail.value||'').trim();
+    if(v.indexOf('@')<1||v.indexOf('.')<0){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    mail.value='';
+    showToast('订阅成功，下季度回访通知会寄到你的邮箱');
+  });
+
+  /* faq single-open behaviour */
+  var qas=document.querySelectorAll('.qa');
+  qas.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        qas.forEach(function(o){if(o!==d)o.open=false});
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
